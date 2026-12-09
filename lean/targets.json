@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-084004-F0FF-DuttaTusharWignerSelfTensorSuperadditivity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Use the fixed Wootters product frame. For \\(a=(q,p)\\in\\mathbb F_2^2\\), its one-qubit phase-point operator is\n\\[\n A_a=\\tfrac12\\bigl(I+(-1)^pX+(-1)^{q+p}Y+(-1)^qZ\\bigr),\n\\]\nwhere \\(X,Y,Z\\) are the Pauli matrices. For \\(n=1,2\\), use \\(A_\\alpha=A_{a_1}\\otimes\\cdots\\otimes A_{a_n}\\) at \\(\\alpha=(a_1,\\ldots,a_n)\\) and write \\(W_\\omega(\\alpha)=2^{-n}\\operatorname{Tr}(\\omega A_\\alpha)\\). Write \\(\\operatorname{Stab}_n\\) for the set of pure \\(n\\)-qubit Pauli stabilizer states. Form the free Wigner polytope and the Wigner distance by\n\\[\n \\mathcal W_{\\mathrm{free}}^{(n)}\n   =\\operatorname{conv}\\{W_\\tau:\\tau\\in\\operatorname{Stab}_n\\},\n \\qquad\n C(\\omega)=\\min_{f\\in\\mathcal W_{\\mathrm{free}}^{(n)}}\\|W_\\omega-f\\|_1.\n\\]\nFor every single-qubit density matrix \\(\\rho\\) with Bloch coordinates satisfying \\(r_xr_yr_z\\le 0\\), does\n\\[\n C(\\rho\\otimes\\rho)\\ge 2C(\\rho)\n\\]\nhold?",
+          "title": "Dutta–Tushar Conjecture 5.7 on self-tensor superadditivity of the Wigner distance",
+          "value": "Determines whether the Wigner distance to the full stabilizer polytope grows at least additively when taking two copies of a state on the nonpositive Bloch-product branch."
+        },
+        "zh": {
+          "statement": "固定 Wootters 乘积相空间框架。对 \\(a=(q,p)\\in\\mathbb F_2^2\\)，单量子比特相点算子为\n\\[\n A_a=\\tfrac12\\bigl(I+(-1)^pX+(-1)^{q+p}Y+(-1)^qZ\\bigr),\n\\]\n其中 \\(X,Y,Z\\) 为 Pauli 矩阵。对 \\(n=1,2\\)，在相点 \\(\\alpha=(a_1,\\ldots,a_n)\\) 处取 \\(A_\\alpha=A_{a_1}\\otimes\\cdots\\otimes A_{a_n}\\)，并记 \\(W_\\omega(\\alpha)=2^{-n}\\operatorname{Tr}(\\omega A_\\alpha)\\)。以 \\(\\operatorname{Stab}_n\\) 表示全部 \\(n\\) 量子比特 Pauli 纯稳定子态。自由 Wigner 多胞体和 Wigner 距离定义为\n\\[\n \\mathcal W_{\\mathrm{free}}^{(n)}\n   =\\operatorname{conv}\\{W_\\tau:\\tau\\in\\operatorname{Stab}_n\\},\n \\qquad\n C(\\omega)=\\min_{f\\in\\mathcal W_{\\mathrm{free}}^{(n)}}\\|W_\\omega-f\\|_1.\n\\]\n对每个 Bloch 坐标满足 \\(r_xr_yr_z\\le 0\\) 的单量子比特密度矩阵 \\(\\rho\\)，是否有\n\\[\n C(\\rho\\otimes\\rho)\\ge 2C(\\rho)\n\\] ？",
+          "title": "Dutta–Tushar 关于 Wigner 距离自张量超可加性的猜想 5.7",
+          "value": "判定 Bloch 坐标乘积非正的量子比特态取两份拷贝后，到完整稳定子多胞体的 Wigner 距离是否至少翻倍。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Soumyojyoti Dutta",
+          "Tushar"
+        ],
+        "locator": "p. 8, §5.4, Conjecture 5.7 (Self-tensor superadditivity, s ≤ 0 branch). “For any qubit state ρ with s(ρ) ≤ 0”",
+        "path": "README.md",
+        "prior_credit": "Dutta and Tushar introduced the Wigner distance in Definition 3.1 and established the general product upper bound in Theorem 4.6. Following Conjecture 5.7, they derived the conjectured inequality conditional on equality in the nonpositive branch of Observation 5.1(i).",
+        "revision": "378ab37f2bacf32bbe369d491aa8021293775256",
+        "sha256": "4aaa576f10fad375efd0be4c411e43b4dd3b49584f7a5c8be1d3fef9ed1500b2"
+      },
+      "state": "preparing",
+      "target_digest": "5e50b46907c24f7e47ca42ead9d8741923d4c973a7e41ff453dc0c465c7246d1"
+    }
+  }
 }

@@ -24,6 +24,30 @@
           "value": "判定 Bloch 坐标乘积非正的量子比特态取两份拷贝后，到完整稳定子多胞体的 Wigner 距离是否至少翻倍。"
         }
       },
+      "review": {
+        "boundary_cases": "Bloch-coordinate zeros and rank-deficient states satisfy the relevant weak conditions. The conjecture covers C(ρ)=0 and the inequality admits equality.",
+        "correspondence": {
+          "conclusion": "The Wigner distance of the tensor square of the matrix is at least twice the Wigner distance of the matrix.",
+          "correspondence": "Hermiticity makes each trace expectation real. The stabilizer eigenray condition gives exactly the source projectors. Nonempty compact free polytopes ensure that the Lean ℓ¹ infimum is attained, and the Kronecker product uses the same state twice.",
+          "definitions": "The phase-point operators have signs p, q+p and q on X, Y and Z. Trace over dimension gives the Wigner coordinates. The distance is the finite ℓ¹ minimum over the convex hull of Wigner images of all pure Pauli stabilizers.",
+          "hypotheses": "The matrix is a trace-one positive semidefinite complex 2 × 2 matrix with r_x r_y r_z ≤ 0.",
+          "reviewer": "site-review-qCeFQ00reqzTN1r7Dl8jiy6FDo1ME9gWGQ6Jc7DvXnk",
+          "scope": "The registered proposition is Conjecture 5.7. Conjecture 5.6 uses two equatorial states and asserts an equality. The general nonpositive-branch product equality in Observation 5.4 is a sufficient antecedent for 5.7.",
+          "source_statement": "Soumyojyoti Dutta and Tushar, A Phase-Space Geometric Measure of Magic in Qubit Systems, arXiv:2603.20792v3, page 8, §5.4, Conjecture 5.7. Observation 5.1 on page 7 defines the sign and §§2.1, 2.3, 3.1–3.2 on page 3 define the distance data."
+        },
+        "dependencies": "The frozen target imports Mathlib. The outer product, convex hull, finite ℓ¹ metric and Kronecker product express the source definitions. The later TrureTuring solution uses the independent pinned theorem resultSelfTensor and agrees with the target distances.",
+        "domains": "States are density matrices over ℂ on Fin 2 and their tensor squares act on Fin 2 × Fin 2. Free vectors and both distances are real, with four and sixteen phase-space coordinates respectively.",
+        "evidence": {
+          "audit_sha256": "5fe6a9b93a37ae6da1f0d3bfdc9620c378d1583d5550120d6c3fe099737464ed",
+          "owner_pull_request": 1,
+          "proposal_sha256": "767bae3b49f7fb2680ee249f2eb02c92c9bfefb8253b5df964144640e2145495"
+        },
+        "nonvacuity": "I/2 and |0⟩⟨0| satisfy the density and branch conditions. Theorem 4.7 gives a strictly negative product example with positive distance at the face state (1,1,−1)/√3.",
+        "preparer": "site-publication-378ab37f2bacf32bbe369d491aa8021293775256",
+        "reviewer": "site-review-qCeFQ00reqzTN1r7Dl8jiy6FDo1ME9gWGQ6Jc7DvXnk",
+        "source_sha256": "4aaa576f10fad375efd0be4c411e43b4dd3b49584f7a5c8be1d3fef9ed1500b2",
+        "target_digest": "5e50b46907c24f7e47ca42ead9d8741923d4c973a7e41ff453dc0c465c7246d1"
+      },
       "source": {
         "authors": [
           "Soumyojyoti Dutta",
@@ -35,7 +59,7 @@
         "revision": "378ab37f2bacf32bbe369d491aa8021293775256",
         "sha256": "4aaa576f10fad375efd0be4c411e43b4dd3b49584f7a5c8be1d3fef9ed1500b2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5e50b46907c24f7e47ca42ead9d8741923d4c973a7e41ff453dc0c465c7246d1"
     }
   }

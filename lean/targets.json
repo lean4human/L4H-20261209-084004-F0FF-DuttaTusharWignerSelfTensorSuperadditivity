@@ -32,11 +32,11 @@
         "locator": "p. 8, §5.4, Conjecture 5.7 (Self-tensor superadditivity, s ≤ 0 branch). “For any qubit state ρ with s(ρ) ≤ 0”",
         "path": "README.md",
         "prior_credit": "Dutta and Tushar introduced the Wigner distance in Definition 3.1 and established the general product upper bound in Theorem 4.6. Following Conjecture 5.7, they derived the conjectured inequality conditional on equality in the nonpositive branch of Observation 5.1(i).",
-        "revision": "378ab37f2bacf32bbe369d491aa8021293775256",
-        "sha256": "4aaa576f10fad375efd0be4c411e43b4dd3b49584f7a5c8be1d3fef9ed1500b2"
+        "revision": "5ac0b041705874249525678852507159c353a923",
+        "sha256": "335b75505b1d1c37b42812b4b265554533507a51bbf9d75f27d68bca7caea711"
       },
       "state": "preparing",
-      "target_digest": "5e50b46907c24f7e47ca42ead9d8741923d4c973a7e41ff453dc0c465c7246d1"
+      "target_digest": "cad689305e86ed6688b498727d826ff22653705c5bfb72366bbe39be147b0171"
     }
   }
 }

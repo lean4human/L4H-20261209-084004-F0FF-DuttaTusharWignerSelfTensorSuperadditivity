@@ -24,6 +24,30 @@
           "value": "判定 Bloch 坐标乘积非正的量子比特态取两份拷贝后，到完整稳定子多胞体的 Wigner 距离是否至少翻倍。"
         }
       },
+      "review": {
+        "boundary_cases": "All zero-product states are included, including the maximally mixed state and equatorial magic states. Pure and mixed states, stabilizer mixtures with C = 0, and equality in the conclusion are allowed. States with positive Bloch-coordinate product fall outside the implication's antecedent.",
+        "correspondence": {
+          "conclusion": "CTwo on the Kronecker square ρ ⊗ₖ ρ is greater than or equal to two times COne on ρ. The two factors are the same matrix and the inequality is non-strict.",
+          "correspondence": "The English and Chinese frozen statements express the same universal implication. Fin 2 encodes each phase-space bit, integer exponent parity agrees with addition in F₂, and the real part preserves the trace of the product of the relevant Hermitian matrices. The ℓ¹ infimum is attained on each nonempty compact free polytope.",
+          "definitions": "QubitMatrix and IsDensity represent the complex 2 × 2 positive semidefinite matrices of trace one. The ordered Pauli list gives the Bloch coordinates and the coefficients of the p. 3, §2.3 Wootters frame. Wigner uses the product phase-point operators of Eqs. (3)–(4). Stab represents all pure Pauli stabilizer projectors of §2.1, Wfree their real Wigner convex hull in §3.1, and COne and CTwo the ℓ¹ distances of Definition 3.1.",
+          "hypotheses": "For every one-qubit density matrix ρ, the only additional antecedent is rₓrᵧr_z ≤ 0, equivalent over the reals to sgn(rₓrᵧr_z) ≤ 0. The target requires neither rank one nor positive magic and uses the same fixed frame in both dimensions.",
+          "reviewer": "site-review-OPMptDAWMSw648BgvhhUdwwioXhndM_n0wPatKNOZpY",
+          "scope": "One proposition, Conjecture 5.7 of Soumyojyoti Dutta and Tushar, in the frame of §2.3 and for two copies of an arbitrary admissible qubit state. The neighboring distinct-factor product equality, the equatorial multiplicativity and factored-deficit conjectures, and general tensor-power claims lie outside this target.",
+          "source_statement": "In arXiv:2603.20792v3, p. 8, §5.4, Conjecture 5.7 (Self-tensor superadditivity, s ≤ 0 branch) reads ‘For any qubit state ρ with s(ρ) ≤ 0: C(ρ ⊗ ρ) ≥ 2C(ρ).’ The sign is defined on p. 7 in Observation 5.1, and the phase-space and distance definitions are on p. 3."
+        },
+        "dependencies": "The target imports Mathlib for matrices, Kronecker products, trace, positive semidefiniteness, unitary subgroups, convex hulls and the WithLp 1 distance. The source correspondence uses the paper's definitions in §§2.1, 2.3, 3.1–3.2 and the sign convention in Observation 5.1. Finite nonempty generation gives the minimum, also checked for the byte-identical previous target using the pinned upstream COne_min and CTwo_min. No product-equality assertion or proof theorem is an antecedent of the target.",
+        "domains": "The quantified input is a complex matrix indexed by Fin 2. The left-hand distance uses the two-qubit Hilbert basis Fin 2 × Fin 2. The phase-point sets have four and sixteen elements, and Wigner functions, convex combinations, Bloch coordinates and distances are real.",
+        "evidence": {
+          "audit_sha256": "689abf2b1040ef0440fb41dbeaef15e8a95a973544aa0972bc73e9faa9fc5adf",
+          "owner_pull_request": 2,
+          "proposal_sha256": "2199aa004611eb90dec077d64ab95db3d30f1a490a804b8e1bef481ad5673183"
+        },
+        "nonvacuity": "The rank-one Z stabilizer |0⟩⟨0| and I/2 meet the hypotheses and have COne = CTwo on their respective one- and two-copy inputs equal to zero. The face state with Bloch vector (1,1,−1)/√3 has product −1/(3√3) and COne = (√3−1)/2. The state with Bloch vector (1,1,−1)/2 also has negative product, is full rank and lies outside the one-qubit stabilizer octahedron.",
+        "preparer": "site-publication-5ac0b041705874249525678852507159c353a923",
+        "reviewer": "site-review-OPMptDAWMSw648BgvhhUdwwioXhndM_n0wPatKNOZpY",
+        "source_sha256": "335b75505b1d1c37b42812b4b265554533507a51bbf9d75f27d68bca7caea711",
+        "target_digest": "cad689305e86ed6688b498727d826ff22653705c5bfb72366bbe39be147b0171"
+      },
       "source": {
         "authors": [
           "Soumyojyoti Dutta",
@@ -35,7 +59,7 @@
         "revision": "5ac0b041705874249525678852507159c353a923",
         "sha256": "335b75505b1d1c37b42812b4b265554533507a51bbf9d75f27d68bca7caea711"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "cad689305e86ed6688b498727d826ff22653705c5bfb72366bbe39be147b0171"
     }
   }
